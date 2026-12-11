@@ -1,6 +1,6 @@
 <?php
 // Plain jump page: accepts /?https://example.com/, /https://example.com/,
-// and bare hosts like ninny.win (https:// assumed). No blocklists.
+// and bare hosts like poop.win (https:// assumed). No blocklists.
 $rawQuery = $_SERVER['QUERY_STRING'] ?? '';
 $rawQuery = preg_replace('/^([a-zA-Z][a-zA-Z0-9+.-]*):\/(?!\/)/', '$1://', $rawQuery);
 $decodedQuery = urldecode($rawQuery);
